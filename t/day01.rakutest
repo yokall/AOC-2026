@@ -1,0 +1,14 @@
+use Test;
+use AOC::Input;
+use AOC::Day::D01;
+
+my @example = lines-of(q:to/END/);
+    57
+    57
+    55
+    END
+
+is AOC::Day::D01::part1(@example), 169, 'part 1 example';
+# is AOC::Day::D01::part2(@example), ..., 'part 2 example';
+
+done-testing;

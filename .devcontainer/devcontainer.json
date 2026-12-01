@@ -1,0 +1,15 @@
+{
+    "name": "AOC 2026 (Raku)",
+    "image": "rakudo-star:latest",
+    "postCreateCommand": "zef install --/test App::Prove6 Test::Output && zef install --/test --deps-only .",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "bscan.raku-navigator"
+            ],
+            "settings": {
+                "terminal.integrated.defaultProfile.linux": "bash"
+            }
+        }
+    }
+}

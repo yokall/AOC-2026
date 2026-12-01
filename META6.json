@@ -1,0 +1,14 @@
+{
+    "name": "AOC2026",
+    "version": "0.0.1",
+    "description": "Advent of Code 2026 in Raku",
+    "perl": "6.*",
+    "depends": [],
+    "test-depends": [
+        "Test::Output"
+    ],
+    "provides": {
+        "AOC::Input": "lib/AOC/Input.rakumod",
+        "AOC::Grid": "lib/AOC/Grid.rakumod"
+    }
+}
