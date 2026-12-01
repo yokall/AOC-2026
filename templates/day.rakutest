@@ -1,0 +1,12 @@
+use Test;
+use AOC::Input;
+use AOC::Day::DNN;
+
+my @example = lines-of(q:to/END/);
+    PASTE EXAMPLE INPUT HERE
+    END
+
+is AOC::Day::DNN::part1(@example), 0, 'part 1 example';
+is AOC::Day::DNN::part2(@example), 0, 'part 2 example';
+
+done-testing;

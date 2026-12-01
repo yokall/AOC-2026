@@ -1,0 +1,5 @@
+FROM rakudo-star:latest
+
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends build-essential git \
+    && rm -rf /var/lib/apt/lists/*
