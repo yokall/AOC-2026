@@ -6,9 +6,27 @@ my @example = lines-of(q:to/END/);
     57
     57
     55
+    57
+    76
+    78
+    57
+    45
+    43
+    78
+    43
+    76
+    43
+    78
+    57
+    45
+    57
+    76
+    43
+    43
+    76
     END
 
-is AOC::Day::D01::part1(@example), 169, 'part 1 example';
-# is AOC::Day::D01::part2(@example), ..., 'part 2 example';
+is AOC::Day::D01::part1(@example), 186276, 'part 1 example';
+is AOC::Day::D01::part2(@example), 193050, 'part 2 example';
 
 done-testing;
