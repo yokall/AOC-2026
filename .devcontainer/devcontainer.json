@@ -3,6 +3,7 @@
     "build": {
         "dockerfile": "Dockerfile"
     },
+    "remoteUser": "vscode",
     "postCreateCommand": "make install",
     "customizations": {
         "vscode": {
