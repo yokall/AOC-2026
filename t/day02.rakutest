@@ -1,0 +1,15 @@
+use Test;
+use AOC::Day::D02;
+
+is AOC::Day::D02::distance('roygbv'), 11, 'roygbv';
+is AOC::Day::D02::distance('vbgyor'), 30, 'vbgyor';
+is AOC::Day::D02::distance('vvvvvv'), 35, 'vvvvvv';
+
+is AOC::Day::D02::part1(['roygbv']), 11, 'part 1 takes the single input line';
+
+is AOC::Day::D02::part2(['rybryb']),             32,  'part 2: rybryb';
+is AOC::Day::D02::part2(['vrvbvg']),             33,  'part 2: vrvbvg';
+is AOC::Day::D02::part2(['groovyyoyo']),         55,  'part 2: groovyyoyo';
+is AOC::Day::D02::part2(['roygbvroygbvroygbv']), 103, 'part 2: roygbv x3';
+
+done-testing;
